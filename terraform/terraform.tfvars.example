@@ -1,0 +1,5 @@
+aws_region               = "us-east-1"
+task_id                  = "sqlserver-aurora17-lab"
+replication_instance_arn = "REPLACE_WITH_EXISTING_INSTANCE_ARN"
+source_endpoint_arn      = "REPLACE_WITH_EXISTING_SOURCE_ENDPOINT_ARN"
+target_endpoint_arn      = "REPLACE_WITH_EXISTING_TARGET_ENDPOINT_ARN"

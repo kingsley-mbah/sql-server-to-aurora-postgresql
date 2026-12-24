@@ -1,0 +1,13 @@
+exports/
+*.log
+.env
+*.pem
+*.key
+*.tfstate*
+*.tfvars
+.terraform/
+__pycache__/
+*.pyc
+.venv/
+*.tfplan
+.terraform.lock.hcl.local

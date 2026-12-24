@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "rule-type": "selection",
+      "rule-id": "1",
+      "rule-name": "include-customers",
+      "object-locator": {
+        "schema-name": "miglab",
+        "table-name": "customers"
+      },
+      "rule-action": "include"
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "2",
+      "rule-name": "include-orders",
+      "object-locator": {
+        "schema-name": "miglab",
+        "table-name": "orders"
+      },
+      "rule-action": "include"
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "3",
+      "rule-name": "include-migration_marker",
+      "object-locator": {
+        "schema-name": "miglab",
+        "table-name": "migration_marker"
+      },
+      "rule-action": "include"
+    }
+  ]
+}
